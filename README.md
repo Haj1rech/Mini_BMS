@@ -41,7 +41,8 @@ SafetyTask has the highest priority so that a slow UART transmission can never d
 Thresholds are scaled to the 0–3.3 V potentiometer range so every state can be tested by hand.
 From any state, only one transition guard can be true at a time.
 
-![State machine designed in Modelio](state_machine.png)
+<img width="519" height="170" alt="state_machine_modelio" src="https://github.com/user-attachments/assets/c011a933-37ad-45bc-884e-d99227e42ef1" />
+
 
 ## Hardware and wiring
 
