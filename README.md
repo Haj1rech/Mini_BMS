@@ -15,6 +15,13 @@ A potentiometer simulates the battery voltage, and the STM32's internal sensor p
 - **UART output** at 115 200 baud, readable in any serial terminal
 - **CAN 2.0A frame** (ID `0x100`, 500 kbit/s) sent and received in loopback mode
 
+
+
+
+https://github.com/user-attachments/assets/9eec1cf9-2c3c-4ecf-9564-c46748925bb5
+
+
+
 ## Architecture
 
 ![FreeRTOS architecture](architecture.png)
@@ -44,6 +51,13 @@ From any state, only one transition guard can be true at a time.
 | Potentiometer 5 kΩ (linear) | outer pins → 3V3 and GND, wiper → A0 (PA0) |
 
 ## Outputs
+
+
+
+
+https://github.com/user-attachments/assets/2658ac90-b5e2-4b36-b870-aa776fde1f66
+
+
 
 **UART** (115 200 baud, 8N1), one line every 100 ms:
 
